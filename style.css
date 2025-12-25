@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css?family=Open+Sans');
+
+*{
+    margin:0 ;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    min-height: 100vh;
+    font-family: 'Open Sans' , sans-serif;
+}
+
+.slider-container{
+    position: relative;
+    overflow: hidden; 
+    width: 100vw;
+    height: 100vh;
+}
+
+.left-slide{
+    height: 100%;
+    width:35% ;
+    top: 0;
+    left: 0;
+    position: absolute;
+    transition: transform 0.5s ease-in-out;
+}
+
+.left-slide > div {
+    height: 100%; 
+    width: 100%;
+    display: flex ;
+    flex-direction: column;
+    color: white;
+
+    justify-content: center;
+    align-items: center;
+}
+.left-slide h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+    margin-top: -40px;
+}
+
+.right-slide{
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 35%; 
+    width: 65%;
+    transition: transform 0.5s ease-in-out;
+
+}
+
+.right-slide > div {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    height: 100%; 
+    width: 100%;
+}
+
+button{
+    background-color: white;
+    color: lightgray;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 15px;
+}
+
+button:hover{
+    color: black;
+}
+button:focus{
+    outline: none;
+}
+
+.slider-container .action-btn .up-btn{
+    position: absolute;
+    transform: translate(0,-100%);
+    left: 35%;
+    top:50% ;
+    border-bottom-right-radius: 9px;
+    border-top-right-radius: 9px;
+}
+.slider-container .action-btn .down-btn{
+    transform: translateX(-100%);
+    position: absolute;
+    left: 35%;
+    top:50% ;
+    border-bottom-left-radius: 9px;
+    border-top-left-radius: 9px;
+}
